@@ -11,7 +11,13 @@ export const metadata: Metadata = {
   },
   description:
     "One app for fiat wallets, bill payments, crypto buy/sell and swaps, dollar cards, and cross-border transfers.",
-  icons: { icon: "/favicon.png" },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: "/apple-icon.png",
+  },
   openGraph: {
     title: "GredoEx | Fiat, Crypto, Bills & Cards",
     description:
