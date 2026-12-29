@@ -3,7 +3,11 @@ frontend:
   phases:
     preBuild:
       commands:
-        - npm ci
+        - nvm install 22
+        - nvm use 22
+        - node -v
+        - npm -v
+        - npm install
     build:
       commands:
         - npm run build
@@ -13,5 +17,5 @@ frontend:
       - "**/*"
   cache:
     paths:
-      - node_modules/**/*
+      - .npm/**/*
       - .next/cache/**/*
